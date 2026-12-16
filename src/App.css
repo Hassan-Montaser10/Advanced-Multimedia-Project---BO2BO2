@@ -1,0 +1,6 @@
+body { background: var(--color-page); color: #0f1f33; }
+
+@keyframes splash-fill { from { width: 0; } to { width: 100%; } }
+@property --p { syntax: "<percentage>"; inherits: false; initial-value: 0%; }
+@keyframes btn-sweep   { from { --p: 0%; } to { --p: 112%; } }
+@keyframes fade-in     { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }

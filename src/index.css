@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --color-page: #006194;
+  --color-brand: #0485c7;
+}
